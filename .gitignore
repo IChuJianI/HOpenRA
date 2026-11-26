@@ -1,0 +1,45 @@
+/oh_modules
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+/.bitfun
+# Retail media and generated resource archives (never commit)
+/entry/src/main/resources/rawfile/*.zip
+/entry/src/main/resources/rawfile/*.mix
+/entry/src/main/resources/rawfile/global-mix-database.dat
+
+# Prebuilt native libraries and user-supplied fonts
+/entry/libs/
+/ohos/derived/OpenRA/mods/common/fonts/*.ttf
+
+# Upstream checkout, third-party source drops and local build trees
+/OpenRA-bleed/
+/ohos/third_party/
+/ohos/build/
+**/bin/
+**/obj/
+
+# Local signing material and machine-specific config (never commit)
+/build-profile.json5
+/local.properties
+*.p12
+*.cer
+*.p7b
+*.jks
+*.keystore
+
+# Local verification copies and promo source captures
+/ohos/.r*check/
+/ohos/tools/promo_src/
+
+# Editor and OS cruft
+.DS_Store
+.idea/
+*.iml
+__pycache__/
+*.pyc

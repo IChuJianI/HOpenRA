@@ -1,0 +1,13 @@
+<Directives xmlns="http://schemas.microsoft.com/netfx/2013/01/metadata">
+  <Application>
+    <!-- NativeAOT generates the reflection invoke stubs used by ObjectCreator,
+         ModData and World only for members the compiler can see. Mod traits are
+         created from YAML, so every member of the game assemblies is declared
+         required for reflection (code is already kept by TrimmerRootAssembly;
+         this adds metadata + invokers). -->
+    <Assembly Name="OpenRA.Game" Dynamic="Required All" />
+    <Assembly Name="OpenRA.Mods.Common" Dynamic="Required All" />
+    <Assembly Name="OpenRA.Mods.Cnc" Dynamic="Required All" />
+    <Assembly Name="OpenRA.Platforms.Ohos" Dynamic="Required All" />
+  </Application>
+</Directives>

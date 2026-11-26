@@ -1,0 +1,11 @@
+export const startEngine: (surfaceId: string, dotnetRoot: string, supportDir: string, scale: number, language: string) => number;
+export const stopEngine: () => void;
+export const getStatus: () => string;
+export const postKey: (type: number, code: number, mods: number, text: number) => void;
+export const postMouse: (x: number, y: number, button: number, action: number) => void;
+export const postMouseMove: (x: number, y: number) => void;
+export const postScroll: (x: number, y: number, dx: number, dy: number) => void;
+export const postSurfaceResize: (width: number, height: number) => void;
+export const setPointerVisible: (visible: boolean) => number;
+export const setCursorWindowId: (id: number) => void;
+export const resetCursor: () => void;

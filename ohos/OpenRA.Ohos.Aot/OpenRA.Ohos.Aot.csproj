@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <RuntimeIdentifier>ohos-arm64</RuntimeIdentifier>
+    <UseRidGraph>true</UseRidGraph>
+    <PublishAot>true</PublishAot>
+    <NativeLib>Shared</NativeLib>
+    <SelfContained>true</SelfContained>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <IlcGenerateCompleteTypeMetadata>true</IlcGenerateCompleteTypeMetadata>
+    <StripSymbols>true</StripSymbols>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>OpenRA.Ohos.Aot</AssemblyName>
+    <RootNamespace>OpenRA.Ohos.Aot</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../derived/OpenRA/OpenRA.Platforms.Ohos/OpenRA.Platforms.Ohos.csproj" />
+    <ProjectReference Include="../derived/OpenRA/OpenRA.Mods.Cnc/OpenRA.Mods.Cnc.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Traits and widgets are discovered through reflection, so the engine and mod
+         assemblies must be linked whole instead of being trimmed. -->
+    <TrimmerRootAssembly Include="OpenRA.Game" />
+    <TrimmerRootAssembly Include="OpenRA.Platforms.Ohos" />
+    <TrimmerRootAssembly Include="OpenRA.Mods.Common" />
+    <TrimmerRootAssembly Include="OpenRA.Mods.Cnc" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Reflection roots: adds invoke stubs for members created from YAML. -->
+    <RdXmlFile Include="rd.xml" />
+  </ItemGroup>
+</Project>

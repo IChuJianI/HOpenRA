@@ -1,0 +1,9 @@
+OpenRA 简体中文译文声明
+
+界面与地图文案译文来自 OpenRA_Simplified_Chinese 项目贡献者，
+部分战役简报译文源自 RASC 中文项目。
+https://github.com/Janlhin/OpenRA_Simplified_Chinese
+
+许可证：GPL-3.0-or-later
+原始英文文案版权归 OpenRA 项目（GPL-3.0）所有。
+本文件随 zh-CN 语言包分发。

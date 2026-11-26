@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<RootNamespace>OpenRA.Platforms.Ohos</RootNamespace>
+	</PropertyGroup>
+	<ItemGroup>
+		<!-- Reuse the backend-neutral graphics objects from the default platform. -->
+		<Compile Include="..\OpenRA.Platforms.Default\FrameBuffer.cs" />
+		<Compile Include="..\OpenRA.Platforms.Default\FreeTypeFont.cs" />
+		<Compile Include="..\OpenRA.Platforms.Default\DummySoundEngine.cs" />
+		<Compile Include="..\OpenRA.Platforms.Default\OpenAlSoundEngine.cs" />
+		<Compile Include="..\OpenRA.Platforms.Default\ITextureInternal.cs" />
+		<Compile Include="..\OpenRA.Platforms.Default\IThreadedGraphicsContext.cs" />
+		<Compile Include="..\OpenRA.Platforms.Default\MultiTapDetection.cs" />
+		<Compile Include="..\OpenRA.Platforms.Default\OpenGL.cs" />
+		<Compile Include="..\OpenRA.Platforms.Default\Shader.cs" />
+		<Compile Include="..\OpenRA.Platforms.Default\StaticIndexBuffer.cs" />
+		<Compile Include="..\OpenRA.Platforms.Default\Texture.cs" />
+		<Compile Include="..\OpenRA.Platforms.Default\ThreadAffine.cs" />
+		<Compile Include="..\OpenRA.Platforms.Default\ThreadedGraphicsContext.cs" />
+		<Compile Include="..\OpenRA.Platforms.Default\VertexBuffer.cs" />
+	</ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\OpenRA.Game\OpenRA.Game.csproj" />
+	</ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="OpenRA-OpenAL-CS" Version="1.0.23" />
+	</ItemGroup>
+</Project>
