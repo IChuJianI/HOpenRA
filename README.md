@@ -65,10 +65,10 @@ RA 免费内容包同样不随仓库分发：从 OpenRA 内容服务获取后，
 
 ## 许可与致谢
 
-本项目以 **GPLv3** 发布，完整文本见 [LICENSE](LICENSE)。第三方组件与素材的摘要声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，全部许可证全文与版权声明见 [THIRD_PARTY_LICENSES.txt](entry/src/main/resources/rawfile/THIRD_PARTY_LICENSES.txt)（该文件也打包进应用，可在游戏内“许可证”页面查看）。
+本项目以 **GPL-3.0-or-later**（GPLv3 或更高版本）发布，完整文本见 [LICENSE](LICENSE)。第三方组件与素材的摘要声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，全部许可证全文与版权声明见 [THIRD_PARTY_LICENSES.txt](entry/src/main/resources/rawfile/THIRD_PARTY_LICENSES.txt)（该文件也打包进应用，可在游戏内“许可证”页面查看）。
 
 - OpenRA 引擎与 RA mod：Copyright (c) The OpenRA Developers and Contributors（GPL-3.0-or-later）
-- 简体中文译文：OpenRA_Simplified_Chinese 项目贡献者，部分战役简报源自 RASC 中文项目（GPL-3.0-or-later）
+- 简体中文译文：OpenRA_Simplified_Chinese 项目贡献者（GPL-3.0-or-later），部分战役简报源自 RASC 中文项目（GPL-3.0）
 - 字体：Noto Sans SC（Copyright 2014-2021 Adobe，SIL OFL 1.1）；GNU FreeFont（Copyright (C) 2002-2009 Free Software Foundation，GPL-3.0-or-later WITH Font-exception-GPL）
 - FreeType 2.13.3（FreeType License）、OpenSSL 3.0.15（Apache-2.0）、Lua 5.1.5（MIT）、Eluant（MIT）
 - OpenAL-CS 1.0.23（LGPL-2.0-only AND Zlib）；OpenAL 1.1 兼容混音器为本项目自行实现

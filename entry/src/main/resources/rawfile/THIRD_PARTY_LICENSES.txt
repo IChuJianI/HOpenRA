@@ -43,9 +43,11 @@ GPLv3 完整文本：应用包内 COPYING 文件
 2. 简体中文翻译
 ------------------------------------------------------------------------
 组件：OpenRA 简体中文界面与地图文案
-版权：OpenRA_Simplified_Chinese 项目贡献者；部分战役简报译文源自 RASC 中文项目
-许可证：GPL-3.0-or-later
+版权：OpenRA_Simplified_Chinese 项目贡献者（GPL-3.0-or-later）；
+      部分战役简报译文源自 RASC 中文项目（GPL-3.0）
+许可证：GPL-3.0-or-later；RASC 部分按 GPL-3.0 提供
 项目主页：https://github.com/Janlhin/OpenRA_Simplified_Chinese
+RASC 项目：https://gitee.com/CastleJing/OpenRA_rasc
 GPLv3 完整文本：应用包内 COPYING 文件
 
 ------------------------------------------------------------------------
@@ -4261,7 +4263,7 @@ SOFTWARE.
 ---------------------------
 - DiscordRichPresence 1.2.1.24 — Copyright (c) Lachee
 - Linguini.Bundle 0.8.1 / Linguini.Shared 0.8.0 / Linguini.Syntax 0.8.0 —
-  Copyright (c) Daniel Fath 2021（按 MIT 许可使用）
+  Copyright (c) Daniel Fath 2021（MIT OR Apache-2.0，按 MIT 许可使用）
 - Microsoft.Extensions.DependencyModel 10.0.0 — Copyright (c) .NET Foundation and Contributors
 - Mono.NAT 3.0.4 — Copyright (C) 2006 Alan McGovern; Copyright (C) 2007 Ben Motmans;
   Copyright (C) 2013 Nicholas Terry

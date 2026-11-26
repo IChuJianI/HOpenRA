@@ -20,9 +20,10 @@ https://github.com/OpenRA/OpenRA
 
 ## 2. 简体中文翻译
 
-界面与地图文案译文来自 OpenRA_Simplified_Chinese 项目贡献者，部分战役简报译文源自 RASC 中文项目。  
-https://github.com/Janlhin/OpenRA_Simplified_Chinese  
-许可证：GPL-3.0-or-later
+界面与地图文案译文来自 OpenRA_Simplified_Chinese 项目贡献者，部分战役简报译文源自 RASC 中文项目。
+
+- https://github.com/Janlhin/OpenRA_Simplified_Chinese（GPL-3.0-or-later）
+- https://gitee.com/CastleJing/OpenRA_rasc（GPL-3.0）
 
 ## 3. 字体
 
@@ -88,7 +89,7 @@ https://llvm.org
 MIT 许可：
 
 - DiscordRichPresence 1.2.1.24 — Copyright (c) Lachee — https://github.com/Lachee/discord-rpc-csharp
-- Linguini.Bundle 0.8.1 / Linguini.Shared 0.8.0 / Linguini.Syntax 0.8.0 — Copyright (c) Daniel Fath 2021 — https://github.com/Ygg01/Linguini
+- Linguini.Bundle 0.8.1 / Linguini.Shared 0.8.0 / Linguini.Syntax 0.8.0 — Copyright (c) Daniel Fath 2021 — https://github.com/Ygg01/Linguini — 双许可 MIT OR Apache-2.0，本项目按 MIT 使用
 - Microsoft.Extensions.DependencyModel 10.0.0 — Copyright (c) .NET Foundation and Contributors — https://dot.net
 - Mono.NAT 3.0.4 — Copyright (C) 2006 Alan McGovern, Copyright (C) 2007 Ben Motmans, Copyright (C) 2013 Nicholas Terry — https://github.com/mono/Mono.Nat
 - Newtonsoft.Json 13.0.1 — Copyright (c) 2007 James Newton-King — https://www.newtonsoft.com/json

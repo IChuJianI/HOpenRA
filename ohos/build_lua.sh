@@ -13,6 +13,7 @@ CFLAGS="--target=aarch64-linux-ohos --sysroot=$SDK/sysroot -O2 -fPIC -DLUA_USE_P
 
 cd "$SRC"
 rm -f *.o
+mkdir -p "$ROOT/entry/libs/arm64-v8a"
 for f in lapi lcode ldebug ldo ldump lfunc lgc llex lmem lobject lopcodes \
          lparser lstate lstring ltable ltm lundump lvm lzio \
          lauxlib lbaselib ldblib liolib lmathlib loslib ltablib lstrlib loadlib linit; do

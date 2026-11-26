@@ -167,7 +167,7 @@ Also thanks to:
     * Wojciech Walaszek (Voidwalker)
     * Wuschel
 
-Using GNU FreeFont distributed under the GNU GPL terms.
+Using GNU FreeFont distributed under the GNU GPL terms, with the font embedding exception.
 
 Using FreeType distributed under the terms of the FreeType License.
 
@@ -184,7 +184,7 @@ Using TagLib# by Stephen Shaw licensed under the GNU LGPL Version 2.1.
 
 Using NVorbis by Andrew Ward distributed under the MIT license.
 
-Using ICSharpCode.SharpZipLib initially by Mike Krueger and distributed under the GNU GPL terms.
+Using ICSharpCode.SharpZipLib initially by Mike Krueger and distributed under the MIT license.
 
 Using rix0rrr.BeaconLib developed by Rico Huijbers distributed under MIT License.
 
@@ -192,12 +192,8 @@ Using DiscordRichPresence developed by Lachee distributed under MIT License.
 
 Using Json.NET developed by James Newton-King distributed under MIT License.
 
-Using ANGLE distributed under the BS3 3-Clause license.
-
 Using Pfim developed by Nick Babcock distributed under the MIT license.
 
 Using Linguini by the Space Station 14 team licensed under Apache and MIT terms.
-
-This site or product includes IP2Location LITE data available from https://www.ip2location.com.
 
 Finally, special thanks goes to the original teams at Westwood Studios and EA for creating the classic games which OpenRA aims to reimagine.
