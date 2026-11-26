@@ -79,4 +79,5 @@ RA 免费内容包同样不随仓库分发：从 OpenRA 内容服务获取后，
 本项目与 Electronic Arts Inc. 无关联；"Command & Conquer" 与 "Red Alert" 为其各自权利人的商标。
 
 作者：李晨（[IChuJianI](https://github.com/IChuJianI)）  
-项目地址：https://github.com/IChuJianI/HOpenRA
+项目地址：https://github.com/IChuJianI/HOpenRA  
+联系邮箱：3093376617@qq.com
