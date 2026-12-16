@@ -23,10 +23,9 @@
 **/bin/
 **/obj/
 
-# Upstream fonts without redistribution permission and non-source agent policy
+# Upstream fonts without redistribution permission
 /OpenRA-bleed/mods/ra/ZoodRangmah.ttf
 /OpenRA-bleed/mods/d2k/Dune2k.ttf
-/OpenRA-bleed/AGENTS.md
 
 # Local signing material and machine-specific config (never commit)
 /build-profile.json5

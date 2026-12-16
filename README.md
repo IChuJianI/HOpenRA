@@ -29,7 +29,7 @@
 | `AppScope/`, `build-profile.sample.json5` | 应用配置与本地签名配置模板 |
 | `store/` | GitHub 用宣传图与应用图标 |
 
-`ohos/third_party/`、预编译库与生成资源不随仓库提交（见 `.gitignore`）。`OpenRA-bleed/` 中受限字体 `ZoodRangmah.ttf`（仅限教育用途）、`Dune2k.ttf`（无明确再分发许可）及上游 `AGENTS.md` 保留在本地但不纳入 Git，`mods/ra/mod.yaml` 与 `mods/d2k/mod.yaml` 已改为引用 `common|FreeSansBold.ttf`。`build-profile.json5`（含本机证书路径与口令）、`local.properties`、`ohos/tools/promo_src/` 也只保留在本地。
+`ohos/third_party/`、预编译库与生成资源不随仓库提交（见 `.gitignore`）。`OpenRA-bleed/` 中受限字体 `ZoodRangmah.ttf`（仅限教育用途）与 `Dune2k.ttf`（无明确再分发许可）保留在本地但不纳入 Git，`mods/ra/mod.yaml` 与 `mods/d2k/mod.yaml` 已改为引用 `common|FreeSansBold.ttf`。`build-profile.json5`（含本机证书路径与口令）、`local.properties`、`ohos/tools/promo_src/` 也只保留在本地。
 
 ## 构建
 
