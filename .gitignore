@@ -17,15 +17,12 @@
 /entry/libs/
 /ohos/derived/OpenRA/mods/common/fonts/*.ttf
 
-# Third-party source drops and local build trees
+# Upstream checkout, third-party source drops and local build trees
+/OpenRA-bleed/
 /ohos/third_party/
 /ohos/build/
 **/bin/
 **/obj/
-
-# Upstream fonts without redistribution permission
-/OpenRA-bleed/mods/ra/ZoodRangmah.ttf
-/OpenRA-bleed/mods/d2k/Dune2k.ttf
 
 # Local signing material and machine-specific config (never commit)
 /build-profile.json5
