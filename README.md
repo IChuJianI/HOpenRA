@@ -22,13 +22,14 @@
 | 路径 | 内容 |
 | --- | --- |
 | `entry/` | 鸿蒙应用（ArkTS 页面、native 平台层、资源 rawfile） |
-| `ohos/derived/OpenRA/` | 派生引擎源码（上游 `OpenRA-bleed` 保持原样，改动只在此树） |
+| `OpenRA-bleed/` | 上游 OpenRA `bleed` 源码镜像（参考用） |
+| `ohos/derived/OpenRA/` | 派生引擎源码（实际构建使用，改动只在此树） |
 | `ohos/*.py`, `ohos/*.sh` | 资源打包、AOT 构建、汉化合并脚本 |
 | `ohos/OpenRA.Ohos.Aot/` | NativeAOT 发布工程 |
 | `AppScope/`, `build-profile.sample.json5` | 应用配置与本地签名配置模板 |
 | `store/` | GitHub 用宣传图与应用图标 |
 
-`OpenRA-bleed/`、`ohos/third_party/`、预编译库与生成资源不随仓库提交（见 `.gitignore`）。`build-profile.json5`（含本机证书路径与口令）、`local.properties`、`ohos/tools/promo_src/` 也只保留在本地。
+`ohos/third_party/`、预编译库与生成资源不随仓库提交（见 `.gitignore`）。`OpenRA-bleed/` 中受限字体 `ZoodRangmah.ttf`（仅限教育用途）与 `Dune2k.ttf`（无明确再分发许可）保留在本地但不纳入 Git，`mods/ra/mod.yaml` 与 `mods/d2k/mod.yaml` 已改为引用 `common|FreeSansBold.ttf`。`build-profile.json5`（含本机证书路径与口令）、`local.properties`、`ohos/tools/promo_src/` 也只保留在本地。
 
 ## 构建
 
